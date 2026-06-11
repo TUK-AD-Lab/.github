@@ -1,6 +1,6 @@
 <div align="center">
 
-# AI & Systems Lab
+# TUK Autonomous Driving Lab
 
 **Tech University of Korea · Department of Computer Engineering**
 
