@@ -51,6 +51,6 @@
 
 <div align="center">
 
-문의 · jhjy2491@korea.ac.kr
+문의 · jhjy2491@tukorea.ac.kr
 
 </div>
